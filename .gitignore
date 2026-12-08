@@ -1,0 +1,32 @@
+# Raw logs and exports
+*.evtx
+*.etl
+*.xml
+*.csv
+*.log
+
+# Screenshots and private evidence
+*.png
+*.jpg
+*.jpeg
+screenshots/
+evidence/
+raw/
+private/
+
+# Allow reviewed, cropped images
+!images/*.png
+
+# Secrets
+.env
+*.key
+*.pem
+*.pfx
+
+# Archives and system files
+*.zip
+*.7z
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
